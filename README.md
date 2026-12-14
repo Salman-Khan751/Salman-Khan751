@@ -1,14 +1,10 @@
-# 👋 Hi, I'm Salman Khan
-
-\<div align="center">
-
-\<img src="assets/banner/banner.svg" width="100%" alt="Salman Khan — AI Engineer, Generative AI Engineer, Full-Stack Developer"/>
-
-\<br/>\<br/>
+<div align="center">
+<img src="assets/banner/banner.svg" width="100%" alt="Salman Khan — AI Engineer, Generative AI Engineer, Full-Stack Developer"/>
+<br/>\<br/>
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2FD9FF&center=true&vCenter=true&width=820&lines=Fine-tuning+LLMs+%7C+Building+RAG+%2B+Agentic+AI+Systems;Shipping+Production+NLP+%2C+Computer+Vision+%26+Speech+AI;Full-Stack+Engineering+with+Python+%2B+React;Turning+AI+Research+into+Production-Ready+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=900\&color=2FD9FF\&center=true\&vCenter=true\&width=820\&lines=Fine-tuning+LLMs+%7C+Building+RAG+%2B+Agentic+AI+Systems;Shipping+Production+NLP+%2C+Computer+Vision+%26+Speech+AI;Full-Stack+Engineering+with+Python+%2B+React;Turning+AI+Research+into+Production-Ready+Products)" alt="Typing SVG"/>
 
-\</div>
+</div>
 
 \<br/>
 
