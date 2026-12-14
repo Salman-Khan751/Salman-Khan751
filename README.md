@@ -1,30 +1,32 @@
+
 <div align="center">
 
 <img src="assets/banner/banner.svg" width="100%" alt="Salman Khan — AI Engineer, Software Engineer, Full-Stack Developer"/>
 
 <br/>
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2FD9FF&center=true&vCenter=true&width=820&lines=Fine-tuning+LLMs+%7C+Building+RAG+%2B+Agentic+AI+Systems;Shipping+Production+NLP+%2C+Computer+Vision+%26+Speech+AI;Full-Stack+Engineering+with+the+MERN+%2B+Python+Stack;Turning+Research+Papers+into+Production-Ready+Products" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2FD9FF&center=true&vCenter=true&width=820&lines=Fine-tuning+LLMs+%7C+Building+RAG+%2B+Agentic+AI+Systems;Shipping+Production+NLP+%2C+Computer+Vision+%26+Speech+AI;Building+Agentic+AI+with+LangGraph+%2B+Python;Turning+Research+Papers+into+Production-Ready+Products" alt="Typing SVG"/>
 </div>
 
 <br/>
 
 ## 🧠 About Me
 
-I'm an **AI Engineer & Full-Stack Developer** with a Bachelor's degree in Artificial Intelligence, specializing in designing, fine-tuning, and shipping production-grade **Machine Learning, NLP, Computer Vision, and Generative / Agentic AI** systems.
+I'm an **AI Engineer & Full-Stack Developer** with a Bachelor's degree in Artificial Intelligence and **1+ year of professional experience**, specializing in designing, fine-tuning, and deploying production-grade **Machine Learning, NLP, Computer Vision, Voice AI, and Generative / Agentic AI** systems.
 
-- 🔭 Currently **Research Associate / AI Engineer at BIIT**, building speech, NLP, computer vision, and content-moderation pipelines for **telecom, healthcare, and transportation** clients
-- 🧬 Proficient in **LLMs, Transformers, RAG, Prompt Engineering, and Agentic AI** using PyTorch, TensorFlow, Hugging Face, LangChain, and LangGraph
-- 🌐 Ship scalable **full-stack applications** with React.js, Node.js, Express.js, Flask, and FastAPI, backed by SQL, MongoDB, Docker, and AWS
-- 🩺 Built **MediTranscribe**, a full-stack AI medical transcription platform — fine-tuned BERT reaches **95% accuracy** across clinical text categories
-- 📞 Deployed a **real-time call intent & emotion detection system** (Whisper + Wav2Vec2.0 + Transformers) for production call-center workflows
+- 🔭 Currently **AI Engineer at Develo IT Solution**, building AI-powered applications and stateful agentic workflows using **LangGraph, LLMs, FastAPI, and scalable backend services**
+- 🛠️ Previously worked on **LLM/RAG network anomaly monitoring, LoRA/QLoRA fine-tuning, medical NLP pipelines, and real-time speech and computer vision systems** at CodeAndFork and BIIT
+- 🧬 Proficient in **LLMs, Transformers, RAG, Prompt Engineering, and LoRA/QLoRA Fine-Tuning** using PyTorch, TensorFlow, Hugging Face, LangChain, and LangGraph
+- 🌐 Ship scalable **full-stack applications** with React.js, Next.js, Node.js, Express.js, Flask, and FastAPI, backed by PostgreSQL, MySQL, MongoDB, Redis, Docker, and AWS
+- 🩺 Built **MediTranscribe**, a full-stack AI medical transcription and clinical assistant platform integrating Whisper-based speech recognition and BERT-based clinical text classification
+- 📞 Developed **real-time Call Intent & Emotion Detection** pipelines using Whisper, Wav2Vec2.0, and Transformer-based models for speech analytics
 - 🎓 BS in Artificial Intelligence — PMAS Arid Agriculture University, Rawalpindi, Pakistan
 
 ### 🚀 Currently Building
-`AI Call Intent & Emotion Detection` — a real-time telecom pipeline combining Whisper, DistilBERT, and Wav2Vec2.0 behind a low-latency FastAPI service
+`Choose KINN` — an AI-powered social networking platform combining **LangGraph, OpenAI API, FastAPI, WebSockets, Redis, and Celery** for stateful conversational workflows and personalized user discovery.
 
 ### 📚 Currently Sharpening
-Advanced **Agentic AI** patterns with LangGraph · Scalable **RAG** architectures & vector search · Cloud-native deployment on AWS
+Advanced **Agentic AI** patterns with LangGraph · Scalable **RAG** architectures & vector search · Low-Latency LLM Quantization & Serving · Cloud-Native Deployment and Observability on AWS
 
 ---
 
@@ -47,12 +49,14 @@ Advanced **Agentic AI** patterns with LangGraph · Scalable **RAG** architecture
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="28"/>
+
 </td>
 <td align="center" valign="top" width="20%">
 
 **🎨 Frontend**
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,bootstrap,jquery,redux&theme=dark" />
+
 </td>
 <td align="center" valign="top" width="20%">
 
@@ -60,6 +64,7 @@ Advanced **Agentic AI** patterns with LangGraph · Scalable **RAG** architecture
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,spring,graphql,hibernate&theme=dark" />
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="28"/>
+
 </td>
 <td align="center" valign="top" width="25%">
 
@@ -67,6 +72,7 @@ Advanced **Agentic AI** patterns with LangGraph · Scalable **RAG** architecture
 <br/>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,kafka,rabbitmq,elasticsearch&theme=dark" />
 <img src="https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="28"/>
+
 </td>
 </tr>
 </table>
@@ -78,17 +84,18 @@ Advanced **Agentic AI** patterns with LangGraph · Scalable **RAG** architecture
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28"/>
 <br/>
-<sub>Matplotlib • Seaborn • Data Annotation • Roboflow</sub>
+<sub>Matplotlib • Seaborn • Vector Databases (Pinecone, FAISS, ChromaDB) • Data Annotation • Roboflow</sub>
 <br/><br/>
 
 **☁️ Cloud, DevOps & Tools**
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,kubernetes,postman,vscode,linux,figma,jira&theme=dark" />
 <br/>
-<sub>CI/CD • Agile / Scrum</sub>
+<sub>CI/CD • Agile / Scrum • Prometheus • Grafana • Monitoring & Observability</sub>
 
 </div>
 
+---
 
 ## 📊 GitHub Analytics
 
@@ -148,11 +155,11 @@ Designed & Engineered by <strong>Salman Khan</strong>
 </p>
 
 <p>
-🤖 AI Engineer • 💻 Software Engineer • ⚡ Full Stack Developer
+🤖 AI Engineer • 🧠 Generative AI Engineer • ⚡ Full-Stack Developer
 </p>
 
 <p>
-Building scalable AI-powered applications with Python, Machine Learning, Deep Learning, LLMs, RAG, LangChain, LangGraph, React, FastAPI, and AWS.
+Building scalable AI-powered applications with Python, Machine Learning, Deep Learning, LLMs, RAG, LangChain, LangGraph, React, FastAPI, Node.js, and AWS.
 </p>
 
 ---
