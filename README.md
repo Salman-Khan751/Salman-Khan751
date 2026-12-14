@@ -1,7 +1,6 @@
-my previous version is this:
 <div align="center">
 
-<img src="assets/banner/banner.svg" width="100%" alt="Salman Khan — AI Engineer, Software Engineer, Full-Stack Developer"/>1
+<img src="assets/banner/banner.svg" width="100%" alt="Salman Khan — AI Engineer, Software Engineer, Full-Stack Developer"/>
 
 <br/>
 <br/>
