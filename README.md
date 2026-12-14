@@ -1,12 +1,13 @@
-
 <div align="center">
 
 <img src="assets/banner/banner.svg" width="100%" alt="Salman Khan — AI Engineer, Software Engineer, Full-Stack Developer"/>
 
 <br/>
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2FD9FF&center=true&vCenter=true&width=820&lines=Fine-tuning+LLMs+%7C+Building+RAG+%2B+Agentic+AI+Systems;Shipping+Production+NLP+%2C+Computer+Vision+%26+Speech+AI;Building+Agentic+AI+with+LangGraph+%2B+Python;Turning+Research+Papers+into+Production-Ready+Products" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2FD9FF&center=true&vCenter=true&width=820&lines=Fine-tuning+LLMs+%7C+Building+RAG+%2B+Agentic+AI+Systems;Shipping+Production+NLP+%2C+Computer+Vision+%26+Speech+AI;Full-Stack+Engineering+with+the+MERN+%2B+Python+Stack;Turning+Research+Papers+into+Production-Ready+Products" alt="Typing SVG"/>
 </div>
+
+<br/>
 
 <br/>
 
